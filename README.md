@@ -5,6 +5,7 @@
 <p>
   <a href="https://misaglight04-ux.github.io/portafolio-misagang/"><img src="https://img.shields.io/badge/Portafolio-ver-4fe0ac?logo=githubpages&logoColor=white" alt="Portafolio"></a>
   <a href="https://x.com/ntmisxzz"><img src="https://img.shields.io/badge/@ntmisxzz-17212e?logo=x&logoColor=white" alt="X: @ntmisxzz"></a>
+  <a href="https://www.tiktok.com/@penguindev67"><img src="https://img.shields.io/badge/@penguindev67-000000?logo=tiktok&logoColor=white" alt="TikTok: @penguindev67"></a>
   <img src="https://img.shields.io/badge/misagang04-5865F2?logo=discord&logoColor=white" alt="Discord: misagang04">
   <a href="https://github.com/misaglight04-ux?tab=followers"><img src="https://img.shields.io/github/followers/misaglight04-ux?label=Followers&logo=github" alt="Seguidores en GitHub"></a>
 </p>
