@@ -1,7 +1,7 @@
-<h1 align="center">Hola, soy <a href="https://misaglight04-ux.github.io/portafolio-misagang/">Misael</a> 👋</h1>
+<h1 align="center">Hola, soy <a href="https://misaglight04-ux.github.io/portafolio-misagang/">Misagang04</a> 👋</h1>
 
 <p align="center">
-  <img src="assets/banner.png" alt="Banner de Misagang04 con un pingüino con audífonos: dev web en formación, webs, videojuegos y automatización" width="100%">
+  <img src="assets/banner.png" alt="Banner de Misagang04 con un pingüino con audífonos: webs, videojuegos y automatización" width="100%">
 </p>
 
 <p>
@@ -13,7 +13,6 @@
 
 ## Sobre mí
 
-- 🐧 Desarrollador web en formación
 - 🎮 Hago páginas web, videojuegos pequeños y automatizaciones
 - 🌱 Aprendiendo JavaScript moderno y Node.js; explorando React, TypeScript y Godot
 - 🛠️ Uso HTML, CSS, JavaScript, Python, SQL y Git
