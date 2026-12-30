@@ -19,7 +19,7 @@
 
 ## Proyectos
 
+- 🩻 [repo-xray](https://github.com/misaglight04-ux/repo-xray): revisa un repositorio local y le da una nota de salud del 0 al 100
 - 🔔 [luau-toasts](https://github.com/misaglight04-ux/luau-toasts): notificaciones para juegos de Roblox, hechas con React-Luau
 - 🌿 [PlantaScan](https://github.com/misaglight04-ux/plantascan-web): escáner de plantas con IA a partir de una foto ([demo](https://misaglight04-ux.github.io/plantascan-web/))
-- 🩻 [repo-xray](https://github.com/misaglight04-ux/repo-xray): revisa un repositorio local y le da una nota de salud del 0 al 100
 - 📊 [NEXORA Automation Dashboard](https://github.com/misaglight04-ux/nexora-automation-dashboard): demo de un panel para gestionar automatizaciones
