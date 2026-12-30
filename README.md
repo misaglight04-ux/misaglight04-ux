@@ -1,5 +1,3 @@
-<h1 align="center">Hola, soy <a href="https://misaglight04-ux.github.io/portafolio-misagang/">Misagang04</a> 👋</h1>
-
 <p align="center">
   <img src="assets/banner.png" alt="Banner de Misagang04 con un pingüino con audífonos: desarrollador de software, webs, videojuegos y automatización" width="100%">
 </p>
